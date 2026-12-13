@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f1efe8" />
+  <meta name="description" content="대한민국 최전방 Discord 커뮤니티의 편제, 직책, 보직과 참여 안내입니다. 실제 대한민국 정부·군과 무관한 비공식 게임 롤플레이 커뮤니티입니다." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="대한민국 최전방 | 커뮤니티 안내" />
+  <meta property="og:description" content="Discord 커뮤니티의 편제와 참여 방법을 확인하세요." />
+  <title>대한민국 최전방 | 커뮤니티 안내</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLrqqnroZ0g7ZGc7IudIj48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNmNTEzZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTE4IDIxaDI4TTE4IDMxaDIyTTE4IDQxaDE2IiBmaWxsPSJub25lIiBzdHJva2U9IiMzZjUxM2UiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InNxdWFyZSIvPjxyZWN0IHg9IjQyIiB5PSIzOCIgd2lkdGg9IjgiIGhlaWdodD0iOCIgZmlsbD0iI2E2NGYzYiIvPjwvc3ZnPgo=" />
+  <style>
+:root {
+  color-scheme: light;
+  --paper: #f1efe8;
+  --paper-dark: #e8e5da;
+  --surface: #faf9f5;
+  --ink: #242820;
+  --muted: #686d62;
+  --line: #d4d2c8;
+  --green: #3f513e;
+  --green-dark: #26352b;
+  --green-light: #dfe5d8;
+  --rust: #a64f3b;
+  --max: 1120px;
+  --sans: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; }
+.skip-link { position: absolute; z-index: 20; top: -70px; left: 14px; padding: 10px 14px; background: var(--green); color: white; }
+.skip-link:focus { top: 10px; }
+.content-width { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+
+.site-header { background: var(--paper); border-bottom: 1px solid var(--line); }
+.header-inner { width: min(var(--max), calc(100% - 48px)); min-height: 76px; margin-inline: auto; display: flex; align-items: center; gap: 34px; }
+.wordmark { display: inline-flex; align-items: center; gap: 11px; padding: 0; border: 0; background: transparent; color: var(--ink); text-align: left; cursor: pointer; }
+.brand-mark { display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid #aeb4a5; background: var(--surface); }
+.brand-mark img { display: block; width: 25px; height: 25px; }
+.brand-copy, .footer-brand div { display: flex; flex-direction: column; line-height: 1.3; }
+.brand-copy strong, .footer-brand strong { font-size: 13px; font-weight: 720; letter-spacing: -.02em; }
+.brand-copy small, .footer-brand small { margin-top: 3px; color: var(--muted); font-size: 9px; }
+.main-nav { display: flex; gap: 27px; margin-left: auto; }
+.main-nav a { color: #4e534a; font-size: 12px; }
+.main-nav a:hover, .back-top:hover { color: var(--rust); }
+.nav-cta { padding: 8px 13px; border: 1px solid var(--green); color: var(--green); font-size: 11px; }
+.nav-cta:hover { background: var(--green); color: white; }
+.notice-strip { display: flex; min-height: 33px; align-items: center; justify-content: center; gap: 9px; padding: 5px 14px; background: #e4e5db; color: #46513f; font-size: 10px; text-align: center; }
+.notice-dot { width: 6px; height: 6px; flex: 0 0 auto; border-radius: 50%; background: var(--rust); }
+
+.hero { position: relative; overflow: hidden; background: var(--green-dark); color: #f6f4ed; }
+.hero::before { position: absolute; top: 0; right: 0; width: 34%; height: 100%; border-left: 1px solid rgba(241,239,232,.1); background: repeating-linear-gradient(0deg, transparent 0 47px, rgba(241,239,232,.035) 48px); content: ""; pointer-events: none; }
+.hero-inner { position: relative; display: grid; width: min(var(--max), calc(100% - 48px)); min-height: 430px; grid-template-columns: 1.45fr .65fr; align-items: center; gap: 55px; margin-inline: auto; padding: 58px 0 68px; }
+.hero-label { display: flex; align-items: center; gap: 9px; margin: 0 0 17px; color: #d2d8c8; font-size: 11px; }
+.hero-label span { width: 19px; height: 2px; background: #c77b63; }
+.hero h1 { margin: 0; font-size: clamp(48px, 7vw, 75px); font-weight: 760; letter-spacing: -.07em; line-height: 1.05; }
+.hero h1 em { color: #cdd6bf; font-style: normal; }
+.hero-subtitle { margin: 20px 0 6px; color: #e2e5dc; font-size: 16px; letter-spacing: .01em; }
+.hero-description { margin: 0; color: #c4cabe; font-size: 12px; line-height: 1.9; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+.button { display: inline-flex; min-height: 41px; align-items: center; justify-content: center; padding: 0 14px; border: 1px solid transparent; cursor: pointer; font-size: 11px; transition: background .18s, color .18s, border-color .18s; }
+.button-primary { background: #d7dfcd; color: #233126; font-weight: 700; }
+.button-primary:hover { background: white; }
+.button-secondary { border-color: rgba(241,239,232,.4); color: #f4f2eb; }
+.button-secondary:hover { border-color: #d7dfcd; color: #d7dfcd; }
+.hero-note { position: relative; z-index: 1; max-width: 310px; justify-self: end; padding: 23px 24px 18px; border: 1px solid rgba(241,239,232,.3); background: #324338; }
+.hero-note-label { margin: 0 0 13px; color: #d2d8c8; font-size: 10px; }
+.hero-note h2 { margin: 0; color: #f4f2eb; font-size: 22px; font-weight: 700; letter-spacing: -.04em; line-height: 1.45; }
+.hero-note>p:not(.hero-note-label) { margin: 11px 0 16px; color: #c6cdc0; font-size: 11px; line-height: 1.8; }
+.hero-note-foot { display: flex; align-items: center; gap: 9px; color: #e0b09f; font-size: 9px; }
+.note-rule { width: 18px; height: 1px; background: #bd725d; }
+.hero-bottom { display: flex; justify-content: space-between; width: min(var(--max), calc(100% - 48px)); margin: 0 auto; padding: 11px 0; border-top: 1px solid rgba(241,239,232,.18); color: #c7cdbf; font-size: 9px; }
+
+.intro-section { padding: 39px 0 43px; border-bottom: 1px solid var(--line); background: var(--surface); }
+.intro-layout { display: grid; grid-template-columns: .82fr 1fr; align-items: end; gap: 60px; }
+.section-kicker { margin: 0 0 7px; color: var(--rust); font-size: 10px; font-weight: 650; }
+.intro-layout h2 { margin: 0; font-size: 22px; letter-spacing: -.04em; }
+.intro-layout>p { max-width: 560px; margin: 0; color: #555a50; font-size: 12px; }
+
+.organization-section { padding: 66px 0 72px; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 23px; }
+.section-heading h2 { margin: 0; font-size: 33px; font-weight: 730; letter-spacing: -.055em; }
+.heading-note { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.8; text-align: right; }
+.org-list { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid #bfc2b8; border-left: 1px solid #bfc2b8; }
+.org-group { min-height: 145px; padding: 18px 20px 20px; border-right: 1px solid #bfc2b8; border-bottom: 1px solid #bfc2b8; background: rgba(250,249,245,.5); }
+.org-group-large { grid-row: span 2; }
+.org-group-heading { display: flex; align-items: baseline; gap: 10px; padding-bottom: 11px; border-bottom: 1px solid #deddd5; }
+.org-number { color: var(--rust); font-family: var(--mono); font-size: 10px; }
+.org-group-heading h3 { margin: 0; font-size: 16px; font-weight: 700; letter-spacing: -.03em; }
+.role-list { display: flex; flex-wrap: wrap; gap: 6px; margin: 13px 0 0; padding: 0; list-style: none; }
+.role-list li { padding: 4px 8px; border: 1px solid #d4d5cc; background: #f6f5ef; color: #373d33; font-size: 10px; line-height: 1.5; }
+.org-footnote { margin: 13px 0 0; color: #72776d; font-size: 10px; }
+
+.teams-section { padding: 60px 0 66px; background: var(--paper-dark); }
+.team-list { border-top: 1px solid #c9c8be; }
+.team-row { display: grid; grid-template-columns: 43px 205px 1fr; align-items: baseline; gap: 15px; padding: 16px 0; border-bottom: 1px solid #c9c8be; }
+.team-index { color: var(--rust); font-family: var(--mono); font-size: 10px; }
+.team-row h3 { margin: 0; font-size: 14px; font-weight: 680; }
+.team-row h3 small { color: var(--green); font-family: var(--mono); font-size: 10px; }
+.team-row p { margin: 0; color: #5e6359; font-size: 11px; }
+
+.join-section { padding: 68px 0 62px; background: var(--surface); }
+.join-layout { display: grid; grid-template-columns: .83fr 1.17fr; column-gap: 72px; row-gap: 22px; }
+.join-heading h2 { margin: 0 0 14px; font-size: clamp(27px, 3.5vw, 38px); font-weight: 720; letter-spacing: -.055em; line-height: 1.3; }
+.join-heading>p:last-of-type { max-width: 370px; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.9; }
+.join-invite { margin-top: 17px; }
+.join-steps { border-top: 1px solid #c9cbc1; }
+.join-step { display: grid; min-height: 76px; grid-template-columns: 35px 1fr; align-items: center; gap: 12px; border-bottom: 1px solid #d9d9d1; }
+.join-step>span { color: var(--rust); font-family: var(--mono); font-size: 10px; }
+.join-step h3 { margin: 0 0 2px; font-size: 12px; font-weight: 700; }
+.join-step p { margin: 0; color: #696e64; font-size: 10px; }
+.channel-note { display: flex; grid-column: 2; flex-direction: column; gap: 4px; padding: 12px 14px; border-left: 3px solid var(--green); background: #eef0e9; }
+.channel-note strong { font-size: 10px; }
+.channel-note span { color: #61665c; font-size: 10px; }
+
+.site-footer { padding: 21px 0; border-top: 1px solid #c9cbc1; background: var(--paper); }
+.footer-main { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 25px; }
+.footer-brand { display: flex; align-items: center; gap: 10px; }
+.footer-main>p { max-width: 590px; margin: 0; color: #686d62; font-size: 9px; }
+.back-top { color: var(--green); font-size: 10px; }
+
+.admin-dialog { position: fixed; width: min(420px, calc(100% - 32px)); padding: 28px; border: 1px solid #8d9a84; background: var(--surface); color: var(--ink); box-shadow: 0 18px 60px rgba(30,36,29,.22); }
+.admin-dialog::backdrop { background: rgba(22,31,25,.62); }
+.dialog-close-form { position: absolute; top: 8px; right: 10px; }
+.dialog-close { border: 0; background: transparent; color: #555a50; font-size: 24px; cursor: pointer; }
+.admin-dialog-mark { width: 36px; height: 36px; margin-bottom: 17px; padding: 4px; border: 1px solid #c5c9bd; }
+.admin-dialog-mark img { width: 100%; height: 100%; }
+.admin-dialog h2 { margin: 0; font-size: 23px; letter-spacing: -.04em; }
+.admin-description { margin: 5px 0 20px; color: var(--muted); font-size: 11px; }
+.admin-form label { display: block; margin-bottom: 6px; font-size: 11px; }
+.admin-form input { width: 100%; height: 42px; padding: 0 11px; border: 1px solid #c3c7bb; outline: none; background: white; color: var(--ink); }
+.admin-form input:focus { border-color: var(--green); box-shadow: 0 0 0 2px rgba(63,81,62,.12); }
+.admin-submit { width: 100%; margin-top: 11px; background: var(--green); color: white; }
+.admin-submit:hover { background: var(--green-dark); }
+.admin-feedback { min-height: 19px; margin: 7px 0 0; color: var(--rust); font-size: 10px; }
+.admin-panel { margin-top: 13px; padding-top: 15px; border-top: 1px solid var(--line); }
+.admin-success { margin: 0 0 5px; color: var(--green); font-size: 12px; font-weight: 700; }
+.admin-panel-note { margin: 0 0 14px; color: var(--muted); font-size: 10px; }
+.admin-logout { min-height: 35px; color: var(--green); border-color: #aab1a4; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+@media (min-width: 761px) and (max-width: 1024px) {
+  .header-inner { gap: 18px; }
+  .main-nav { gap: 16px; }
+  .hero-inner { min-height: 390px; grid-template-columns: minmax(0, 1.2fr) minmax(240px, .8fr); gap: 28px; padding: 46px 0 56px; }
+  .hero-note { padding: 20px; }
+  .hero-note h2 { font-size: clamp(17px, 2vw, 20px); }
+  .intro-layout { gap: 32px; }
+  .join-layout { column-gap: 40px; }
+  .team-row { grid-template-columns: 36px minmax(135px, 190px) minmax(0, 1fr); gap: 12px; }
+}
+
+@media (max-width: 900px) and (max-height: 500px) and (orientation: landscape) {
+  .hero-inner { min-height: 0; gap: 20px; padding: 26px 0 30px; grid-template-columns: minmax(0, 1.1fr) minmax(220px, .9fr); }
+  .hero-label { margin-bottom: 10px; }
+  .hero h1 { font-size: clamp(40px, 7vw, 55px); }
+  .hero-subtitle { margin-top: 14px; }
+  .hero-actions { margin-top: 17px; }
+  .hero-note { padding: 15px 17px; }
+  .hero-note h2 { font-size: clamp(16px, 2.4vw, 20px); }
+}
+
+@media (max-width: 760px) {
+  .content-width, .header-inner, .hero-inner, .hero-bottom { width: calc(100% - 36px); }
+  .header-inner { min-height: 68px; gap: 8px; }
+  .brand-mark { width: 32px; height: 32px; }
+  .brand-mark img { width: 22px; height: 22px; }
+  .brand-copy strong { font-size: 11px; }
+  .brand-copy small { font-size: 8px; }
+  .main-nav { display: none; }
+  .nav-cta { margin-left: auto; padding: 7px 9px; font-size: 10px; }
+  .notice-strip { justify-content: flex-start; font-size: 9px; }
+  .hero-inner { min-height: 0; grid-template-columns: 1fr; gap: 26px; padding: 47px 0 35px; }
+  .hero::before { width: 28%; }
+  .hero h1 { font-size: clamp(48px, 14vw, 68px); }
+  .hero-subtitle { font-size: 14px; }
+  .hero-description { font-size: 11px; }
+  .hero-note { justify-self: stretch; max-width: none; padding: 17px 18px; }
+  .hero-note h2 { font-size: 18px; }
+  .hero-note>p:not(.hero-note-label) { max-width: 430px; }
+  .hero-bottom { font-size: 8px; }
+  .intro-section { padding: 31px 0; }
+  .intro-layout { grid-template-columns: 1fr; gap: 10px; }
+  .intro-layout h2 { font-size: 19px; }
+  .intro-layout>p { font-size: 11px; }
+  .organization-section, .teams-section, .join-section { padding: 49px 0; }
+  .section-heading { align-items: flex-start; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+  .section-heading h2 { font-size: 28px; }
+  .heading-note { text-align: left; }
+  .org-list { grid-template-columns: 1fr; }
+  .org-group { min-height: auto; padding: 16px; }
+  .org-group-large { grid-row: auto; }
+  .role-list li { font-size: 10px; }
+  .team-row { grid-template-columns: 28px 1fr; gap: 3px 10px; padding: 14px 0; }
+  .team-row h3 { font-size: 13px; }
+  .team-row p { grid-column: 2; font-size: 10px; }
+  .join-layout { grid-template-columns: 1fr; row-gap: 19px; }
+  .join-heading h2 { font-size: 30px; }
+  .channel-note { grid-column: 1; }
+  .footer-main { grid-template-columns: 1fr auto; gap: 13px; }
+  .footer-main>p { grid-column: 1 / -1; grid-row: 2; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}
+
+  </style>
+  <!-- GitHub Pages static export: styles and logo are embedded; server-only admin login is intentionally omitted. -->
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#main" aria-label="대한민국 최전방">
+        <span class="brand-mark" aria-hidden="true"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLrqqnroZ0g7ZGc7IudIj48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNmNTEzZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTE4IDIxaDI4TTE4IDMxaDIyTTE4IDQxaDE2IiBmaWxsPSJub25lIiBzdHJva2U9IiMzZjUxM2UiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InNxdWFyZSIvPjxyZWN0IHg9IjQyIiB5PSIzOCIgd2lkdGg9IjgiIGhlaWdodD0iOCIgZmlsbD0iI2E2NGYzYiIvPjwvc3ZnPgo=" alt="" /></span>
+        <span class="brand-copy"><strong>대한민국 최전방</strong><small>Discord 커뮤니티 안내</small></span>
+      </a>
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#organization">조직 편제</a>
+        <a href="#teams">보직·부서</a>
+        <a href="#join">참여 안내</a>
+      </nav>
+      <a class="nav-cta" href="#join">참여 방법</a>
+    </div>
+    <div class="notice-strip"><span class="notice-dot" aria-hidden="true"></span> 비공식 게임 롤플레이 커뮤니티 · 대한민국 정부·군 공식 사이트가 아닙니다</div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-label"><span></span> 커뮤니티 안내</p>
+          <h1 id="hero-title">대한민국<br /><em>최전방</em></h1>
+          <p class="hero-subtitle">편제 · 직책 · 참여 방법</p>
+          <p class="hero-description">Discord에서 운영되는 게임 기반 롤플레이 커뮤니티입니다.<br />아래에서 서버의 역할 구조와 참여 안내를 확인할 수 있습니다.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#organization">조직 편제 확인</a>
+            <a class="button button-secondary" href="#join">참여 안내 보기</a>
+          </div>
+        </div>
+        <aside class="hero-note" aria-label="커뮤니티 안내">
+          <p class="hero-note-label">먼저 확인해 주세요</p>
+          <h2>지금당장 만나보세요!</h2>
+          <p>실제 군 복무, 채용, 정부 업무와 관련이 없습니다. 직책은 서버 내 역할 설정을 따릅니다.</p>
+          <div class="hero-note-foot"><span class="note-rule"></span><span>공식 기관과 무관</span></div>
+        </aside>
+      </div>
+      <div class="hero-bottom"><span>대한민국 최전방</span><span>편제와 참여 안내</span></div>
+    </section>
+
+    <section class="intro-section" aria-labelledby="intro-title">
+      <div class="content-width intro-layout">
+        <div>
+          <p class="section-kicker">안내</p>
+          <h2 id="intro-title">이 페이지에서 확인할 수 있는 내용</h2>
+        </div>
+        <p>서버에서 사용하는 계열과 직책을 정리했습니다. 담당자, 모집 상황, 초대 주소 등 바뀔 수 있는 정보는 Discord 공지와 운영진 안내를 확인해 주세요.</p>
+      </div>
+    </section>
+
+    <section class="organization-section" id="organization" aria-labelledby="organization-title">
+      <div class="content-width">
+        <div class="section-heading">
+          <div><p class="section-kicker">조직 안내</p><h2 id="organization-title">편제와 직책</h2></div>
+          <p class="heading-note">아래 명칭은 커뮤니티에서 사용하는 역할입니다.<br />실제 공직·군 계급과는 무관합니다.</p>
+        </div>
+
+        <div class="org-list">
+          <article class="org-group">
+            <div class="org-group-heading"><span class="org-number">01</span><h3>소유자 계열</h3></div>
+            <ul class="role-list"><li>회장급</li><li>총장급</li><li>부장급</li><li>과장급</li></ul>
+          </article>
+          <article class="org-group">
+            <div class="org-group-heading"><span class="org-number">02</span><h3>관리계열</h3></div>
+            <ul class="role-list"><li>부소유자</li><li>총관리진</li><li>관리자</li></ul>
+          </article>
+          <article class="org-group org-group-large">
+            <div class="org-group-heading"><span class="org-number">03</span><h3>육군본부</h3></div>
+            <ul class="role-list"><li>군사중앙위원회위원장</li><li>국군통수권자</li><li>국무총리</li><li>부 국무총리</li><li>국방부 장관</li><li>국방부 차관</li><li>육군참모총장</li><li>합동참모의장</li><li>육군참모차장</li><li>육군주임원사</li></ul>
+          </article>
+          <article class="org-group">
+            <div class="org-group-heading"><span class="org-number">04</span><h3>장성급 장교</h3></div>
+            <ul class="role-list"><li>대장</li><li>중장</li><li>소장</li><li>준장</li></ul>
+          </article>
+          <article class="org-group">
+            <div class="org-group-heading"><span class="org-number">05</span><h3>관리팀</h3></div>
+            <ul class="role-list"><li>관리팀장</li><li>육군본부</li><li>관리팀</li></ul>
+          </article>
+          <article class="org-group">
+            <div class="org-group-heading"><span class="org-number">06</span><h3>협회</h3></div>
+            <ul class="role-list"><li>자문위원</li></ul>
+          </article>
+          <article class="org-group">
+            <div class="org-group-heading"><span class="org-number">07</span><h3>콘텐츠 크리에이터</h3></div>
+            <ul class="role-list"><li>선임콘텐트 크리에이터</li><li>콘텐츠 크리에이터</li></ul>
+          </article>
+        </div>
+        <p class="org-footnote">역할의 세부 권한과 최신 변경 사항은 Discord의 편제 안내를 기준으로 합니다.</p>
+      </div>
+    </section>
+
+    <section class="teams-section" id="teams" aria-labelledby="teams-title">
+      <div class="content-width">
+        <div class="section-heading">
+          <div><p class="section-kicker">보직·활동 분야</p><h2 id="teams-title">서버에서 확인할 보직</h2></div>
+          <p class="heading-note">담당자와 현재 배치는 수시로 바뀔 수 있습니다.<br />이름이나 담당자를 임의로 기재하지 않았습니다.</p>
+        </div>
+        <div class="team-list">
+          <article class="team-row"><span class="team-index">01</span><h3>군사경찰</h3><p>담당 보직과 안내는 Discord 편제 채널에서 확인해 주세요.</p></article>
+          <article class="team-row"><span class="team-index">02</span><h3>육군훈련소 <small>KATC</small></h3><p>인증 가이드와 센터 이용 방법을 참고해 주세요.</p></article>
+          <article class="team-row"><span class="team-index">03</span><h3>운영·교육·콘텐츠</h3><p>관리팀 및 콘텐츠 크리에이터 관련 안내는 서버 공지를 확인해 주세요.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="join-section" id="join" aria-labelledby="join-title">
+      <div class="content-width join-layout">
+        <div class="join-heading"><p class="section-kicker">참여 안내</p><h2 id="join-title">Discord에서<br />커뮤니티에 참여하세요.</h2><p>아래 초대 링크로 서버에 참여한 뒤, 인증 가이드와 최신 안내를 확인해 주세요.</p><a class="button button-primary join-invite" href="https://discord.gg/ZYxvx9VzKT" target="_blank" rel="noopener noreferrer">Discord 서버 참여하기 ↗</a></div>
+        <div class="join-steps">
+          <article class="join-step"><span>01</span><div><h3>Discord 서버 참여</h3><p>위의 초대 링크를 열어 서버에 참여합니다.</p></div></article>
+          <article class="join-step"><span>02</span><div><h3>인증·센터 안내 읽기</h3><p>‘인증 가이드’와 ‘센터 이용 방법’을 확인합니다.</p></div></article>
+          <article class="join-step"><span>03</span><div><h3>모집 안내 확인</h3><p>‘모집시험’ 및 보직 관련 공지를 확인합니다.</p></div></article>
+        </div>
+        <div class="channel-note"><strong>커뮤니티 채널</strong><span>아이디어 · 안건/건의 · 마음의 편지 · 투표 · 이벤트 · 버그 신고</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="content-width footer-main">
+      <div class="footer-brand"><span class="brand-mark" aria-hidden="true"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLrqqnroZ0g7ZGc7IudIj48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNmNTEzZSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTE4IDIxaDI4TTE4IDMxaDIyTTE4IDQxaDE2IiBmaWxsPSJub25lIiBzdHJva2U9IiMzZjUxM2UiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InNxdWFyZSIvPjxyZWN0IHg9IjQyIiB5PSIzOCIgd2lkdGg9IjgiIGhlaWdodD0iOCIgZmlsbD0iI2E2NGYzYiIvPjwvc3ZnPgo=" alt="" /></span><div><strong>대한민국 최전방</strong><small>Discord 커뮤니티 안내</small></div></div>
+      <p>본 사이트는 비공식 게임 롤플레이 커뮤니티를 소개합니다. 대한민국 정부·국방부·대한민국 국군과 공식적인 관련이 없습니다.</p>
+      <a href="#main" class="back-top">맨 위로 ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
